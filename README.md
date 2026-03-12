@@ -119,15 +119,12 @@ Ce projet a été réalisé dans le cadre d’un **cours d'introduction a l'inte
 
 ##  Auteur
 
-**Laurence Agbessi**
-Étudiant / Développeur & Data Enthusiast
+**N'TCHA Kouagou Joseph**
+Étudiant en master1 / Développeur & Data Analyste
 
 
 ## Licence
 
-Ce projet est à usage **pédagogique et académique**.
+Ce projet est à usage **de recherche et de consolidation des acquis en analyse de données**.
 Libre à être réutilisé avec mention de l’auteur.
 
----
-
-Si tu veux, je peux aussi te faire une **version anglaise pour GitHub public** ou une version encore plus “research style” (avec citations et références bibliographiques).
